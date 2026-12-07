@@ -1,0 +1,4 @@
+以下はモデルの出力サンプルです。一部に外国語が混ざっています。
+結果については 감사합니다 という表現が出てしまいました。
+The model was trained on a large multilingual dataset and sometimes switches languages mid-sentence.
+以上がサンプルです。
